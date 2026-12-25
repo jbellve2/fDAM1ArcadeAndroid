@@ -23,8 +23,13 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            // R8 elimina el codi i els recursos que no es fan servir, i redueix molt la mida de l'APK.
+            isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            // Signatura de proves amb la clau de depuració per poder instal·lar l'APK directament.
+            // Per publicar a Google Play, canvieu-ho per la vostra clau de release.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
     compileOptions {
