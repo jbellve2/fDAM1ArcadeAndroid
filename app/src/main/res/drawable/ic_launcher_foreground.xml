@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Marques de la carretera -->
+    <path
+        android:pathData="M25,20 L28,20 L28,34 L25,34 Z M25,48 L28,48 L28,62 L25,62 Z M25,76 L28,76 L28,88 L25,88 Z M80,20 L83,20 L83,34 L80,34 Z M80,48 L83,48 L83,62 L80,62 Z M80,76 L83,76 L83,88 L80,88 Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.45"/>
+    <!-- Rodes -->
+    <path
+        android:pathData="M38,42 L43,42 L43,53 L38,53 Z M38,62 L43,62 L43,73 L38,73 Z M65,42 L70,42 L70,53 L65,53 Z M65,62 L70,62 L70,73 L65,73 Z"
+        android:fillColor="#FF101418"/>
+    <!-- Carrosseria -->
+    <path
+        android:pathData="M50,30 L58,30 Q67,30 67,40 L67,68 Q67,78 58,78 L50,78 Q41,78 41,68 L41,40 Q41,30 50,30 Z"
+        android:fillColor="#FFFF4D5A"/>
+    <path
+        android:pathData="M50,30 L58,30 Q67,30 67,40 L67,44 L41,44 L41,40 Q41,30 50,30 Z"
+        android:fillColor="#FFFF7480"
+        android:fillAlpha="0.7"/>
+    <!-- Franges esportives -->
+    <path
+        android:pathData="M51,30 L53.5,30 L53.5,78 L51,78 Z M54.5,30 L57,30 L57,78 L54.5,78 Z"
+        android:fillColor="#FFFFFFFF"/>
+    <!-- Parabrisa i lluneta -->
+    <path
+        android:pathData="M45,39 Q45,37 47,37 L61,37 Q63,37 63,39 L62,46 L46,46 Z"
+        android:fillColor="#FF9AD8FF"/>
+    <path
+        android:pathData="M46,62 L62,62 L63,69 Q63,71 61,71 L47,71 Q45,71 45,69 Z"
+        android:fillColor="#FF7FBDEB"/>
+    <!-- Fars i llums del darrere -->
+    <path
+        android:pathData="M43,33 L48,33 L48,36 L43,36 Z M60,33 L65,33 L65,36 L60,36 Z"
+        android:fillColor="#FFFFE27A"/>
+    <path
+        android:pathData="M43,73 L48,73 L48,76 L43,76 Z M60,73 L65,73 L65,76 L60,76 Z"
+        android:fillColor="#FFFFD6D6"/>
+</vector>
